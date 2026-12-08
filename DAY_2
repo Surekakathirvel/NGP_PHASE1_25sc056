@@ -1,16 +1,16 @@
-Q-1
+Q-1(name print)
 class Main{
     public static void main(String[] args){
         System.out.println("Sureka K R");
     }
 }
-Q-2
+Q-2(address print)
 class Main{
     public static void main(String[] args){
         System.out.println("NGP \"CS\" BATCH");
     }
 }
-Q-3
+Q-3(unit number)
 import java.util.*;
 class Main{
     public static void main(String[] args){
@@ -19,7 +19,7 @@ class Main{
         System.out.println(a%10);
     }
 }
-Q-4
+Q-4(float value)
 import java.util.*;
 class Main{
     public static void main(String[] args){
@@ -29,7 +29,7 @@ class Main{
         System.out.printf("%.2f", a);
     }
 }
-Q-5
+Q-5(first character print)
 import java.util.*;
 class Main{
     public static void main(String[] args){

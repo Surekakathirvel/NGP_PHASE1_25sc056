@@ -63,3 +63,29 @@ class Main{
         System.out.print(b+" is greater ");
 }
 }
+Q-8(Check the number is postive negative and zero)
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+     if(a>0)
+        System.out.printf("Positive");
+    else if (a<0) 
+        System.out.print("  Negative ");
+    else
+        System.out.print("Zero");
+}
+}
+Q-9( Divisible by 3 or not give remainder)
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+     if(a%3==0)
+        System.out.printf("DIVISIBLE BY 3");
+    else
+        System.out.print("NOT DIVISIBLE BY 3 AND REMAINDER IS "+a%3);
+}
+}

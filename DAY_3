@@ -70,3 +70,27 @@ class Main{
        
     }
 }
+Q-4(RANGE GET FROM USER)
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner (System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        for(;a<b;a++){
+            System.out.print(a+" ");
+        }
+    }
+}
+Q-5(factor sum)
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner (System.in);
+        int n = sc.nextInt();
+        for(int i =1;i<=n;i++){
+            if(n%i==0)
+            System.out.print(i+" ");
+        }
+    }
+}

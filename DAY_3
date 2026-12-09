@@ -1,3 +1,4 @@
+Q-1(HOURS,MINUTES,SECONDS ARE VALID OR NOT)
 import java.util.*;
 class Main{
     public static void main(String[] args){

@@ -120,3 +120,60 @@ class Main{
         System.out.print(fact);
     }
 }
+Q-7(tables program)
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner (System.in);
+        int n = sc.nextInt();
+        int m = sc.nextInt();
+        for(int i =1;i<=n;i++){
+            System.out.println(i+"*"+m+"="+i*m);
+        }
+    }
+}
+WITHOUT USING * OPERATOR
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner (System.in);
+        int n = sc.nextInt();
+        int m = sc.nextInt();
+        int ans = 0;
+        for(int i =1;i<=n;i++){
+            ans=ans+m;
+            System.out.println(i+"*"+m+"="+ans);
+        }
+    }
+}
+Q-8(COUNT THE NO OF DIGITS )
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner (System.in);
+        int n = sc.nextInt();
+        int count = 0;
+        while(n!=0){
+            n=n/10;
+            count+=1;
+        }
+        System.out.print(count);
+
+    }
+}
+Q-9(SUM THE GIVEN NO OF DIGITS)
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner (System.in);
+        int n = sc.nextInt();
+        int sum = 0;
+        while(n!=0){
+            int d=n%10;
+            sum=sum+d;
+            n=n/10;
+        }
+        System.out.print(sum);
+
+    }
+}

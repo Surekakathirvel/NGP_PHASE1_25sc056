@@ -12,3 +12,61 @@ class Main{
             System.out.print("INVALID");
     }
 }
+Q-2(SWITCH CASE)
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner (System.in);
+        int a = sc.nextInt();
+        switch(a){
+            case 1:
+                System.out.print("CSE");
+                break;
+            case 2:
+                System.out.print("EEE");
+                break;
+            case 3:
+                System.out.print("CSBS");
+                break;
+            case 4:
+                System.out.print("CS");
+                break;
+            case 5:
+                System.out.print("AIML");
+                break;
+            default:
+                System.out.print("INVALID");
+        }
+       
+    }
+}
+Q-3(CALCULATOR)
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner (System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        char n = sc.next().charAt(0);
+        switch(n){
+            case '+':
+                System.out.print(a+b);
+                break;
+            case '-':
+                System.out.print(a-b);
+                break;
+            case '*':
+                System.out.print(a*b);
+                break;
+            case '/':
+                System.out.print(a/b);
+                break;
+            case '%':
+                System.out.print(a%b);
+                break;
+            default:
+                System.out.print("INVALID");
+        }
+       
+    }
+}

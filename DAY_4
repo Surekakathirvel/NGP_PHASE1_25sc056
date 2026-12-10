@@ -44,6 +44,8 @@ class Main{
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
         int m = sc.nextInt();
+        while(n<=1)
+        n=n+1
         for(int j=n;j<=m;j++){
             int c=0;
             for(int i=2;i<j/2;i++){

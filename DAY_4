@@ -37,3 +37,23 @@ class Main{
         System.out.print(" prime number");
     }
 }
+Q-3(PRIME NUMBER WITH GIVEN RANGE)
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int m = sc.nextInt();
+        for(int j=n;j<=m;j++){
+            int c=0;
+            for(int i=2;i<j/2;i++){
+                if(j%i==0){
+                     c++;
+                }
+            }
+            if(c<1){
+                System.out.println(j);
+            }
+        }
+    }
+}

@@ -59,4 +59,29 @@ class Main{
         }
     }
 }
-Q-4(PERFECT NUMBER)
+Q-4(AMSTRONG NUMBER)
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int d,temp=n,c=0;
+        while(n!=0){
+            n=n/10;
+            c+=1;
+        }
+        n=temp;
+        int sum=0;
+        while(n!=0){
+            d=n%10;
+            sum=sum+(int)Math.pow(d,c);
+            n=n/10;
+        }
+        if(sum==temp){
+            System.out.print("Amstrong number");
+        }
+        else
+        System.out.print("Not Amstrong number");
+        
+    }
+}

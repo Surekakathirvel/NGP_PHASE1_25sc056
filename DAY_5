@@ -214,3 +214,52 @@ class Main{
  
     }
 }
+Q-10(reverse the number with index value)
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int arr[] = new int[n];
+        int s=0,e=n-1;
+        for(int i=0;i<n;i++)
+        arr[i]=sc.nextInt();
+        while(s<e){
+            int temp=arr[s];
+            arr[s]=arr[e];
+            arr[e]=temp;
+            s++;
+            e--;
+        }
+        for(int i=0;i<n;i++)
+        System.out.print(arr[i]+" ");
+       
+ 
+    }
+}
+Q-11(SEARCHING THE ELEMENT IN ARRAY)
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int arr[] = new int[n];
+        int s=0;
+        for(int i=0;i<n;i++)
+        arr[i]=sc.nextInt();
+        int key = sc.nextInt();    
+        for(int i=0;i<n;i++)
+        {
+           if(arr[i]==key){
+               s++;
+               break;
+           }
+        }
+        if(s==1){
+            System.out.print("Key value is found");
+        }
+        else
+        System.out.print("Not found");
+ 
+    }
+}

@@ -162,7 +162,7 @@ class Main{
         
     }
 }
-Q-7(REVERSE THE NUMBER)
+Q-7(SWAP THE NUMBER)
 import java.util.*;
 class Main{
     public static void main (String[] args) {
@@ -176,5 +176,41 @@ class Main{
         System.out.println("m="+m);
         
         
+    }
+}
+Q-8(REVERSE THE NUMBER IN ARRAY)
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int arr[] = new int[n];
+        for(int i=0;i<n;i++)
+        arr[i]=sc.nextInt();
+        for(int i=n-1;i>=0;i--){
+                System.out.println(arr[i]);
+        }
+ 
+    }
+}
+Q-9(Zoho Question)
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int arr[] = new int[n];
+        int sum=0,count=0;
+        float avg;
+        for(int i=0;i<n;i++){
+            arr[i]=sc.nextInt();
+            if(arr[i]%2==0&&arr[i]%3==0){
+                sum=sum+arr[i];
+                count++;
+            }
+        }
+        avg=sum/count;
+        System.out.printf("Average value:%.2f",avg);
+ 
     }
 }

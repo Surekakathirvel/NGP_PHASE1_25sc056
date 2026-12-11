@@ -266,25 +266,47 @@ class Main{
 Q-12(Reverse the given number using given array)
 10 20 30 40 50 
 20 10 40 30 50
-import java.util.*;
-class Main{
-    public static void main (String[] args) {
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
-        int arr[] = new int[n];
-        int s=0,e=s+1;
-        for(int i=0;i<n;i++)
-        arr[i]=sc.nextInt();
-        while(s<e){
-            int temp=arr[s];
-            arr[s]=arr[e];
-            arr[e]=temp;
-            s++;
-            e--;
+        int[] arr = new int[n];
+        for (int i = 0; i < n; i++) {
+            arr[i] = sc.nextInt();
         }
-        for(int i=0;i<n;i++)
+        for (int i = 0; i < n - 1; i += 2) {
+            int temp = arr[i];
+            arr[i] = arr[i + 1];
+            arr[i + 1] = temp;
+        }
+        for (int i = 0; i < n; i++) {
+            System.out.print(arr[i] + " ");
+        }
+    }
+}
+Q-13
+0 1 0 1 1
+0 0 1 1 1
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int[] arr = new int[n];
+        int zc=0;
+        int i;
+        for ( i = 0; i < n; i++) {
+            arr[i] = sc.nextInt();
+            if(arr[i]==0)
+            zc++;
+        }
+        for(i=0;i<zc;i++)
+        arr[i]=0;
+        for(i=zc;i<n;i++)
+        arr[i]=1;
+        for(i=0;i<n;i++)
         System.out.print(arr[i]+" ");
-       
- 
+        
     }
 }

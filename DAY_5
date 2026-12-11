@@ -68,6 +68,7 @@ class Main{
         }
     }
 }
+********************************************************************** NOTES ************************************************************************************
 Data Structures 
 • When memory is allocated continuously, the memory blocks are 
 organized in a systematic manner. 
@@ -109,3 +110,5 @@ Advantages of Array
 4. Reduces the number of variables.  
 Syntax: 
 datatype arrayname[]=new datatype[];
+
+  ***********************************************************************************************************************************************************

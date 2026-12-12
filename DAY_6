@@ -19,3 +19,19 @@ class Solution {
         System.out.print(nums[i]+" ");
     }
 }
+Q-2(missing number)
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int sum=0,s=0;
+        int arr[] = new int[n-1];
+        for(int i=0;i<n-1;i++){
+            arr[i]=sc.nextInt();
+            s+=arr[i];
+        }
+        sum=n*(n+1)/2;
+        System.out.print("Missing Element:"+(sum-s));
+    }
+}

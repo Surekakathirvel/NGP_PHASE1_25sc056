@@ -61,3 +61,63 @@ class Main{
         System.out.print("No.of.Vowels:"+w);
     }
 }
+Q-5(WITHOUT USING UPPERCASE SYNTAX TO CONVERT IT INTO UPPERCASE TO LOWERCASE)
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        for(char ch:s.toCharArray()){
+            if(Character.isUpperCase(ch)){
+            ch=(char)(ch+32);
+            System.out.print(ch);
+        }
+        else if(Character.isLowerCase(ch)){
+            ch=(char)(ch-32);
+            System.out.print(ch);
+        }
+        else
+        System.out.print(ch);
+        }
+    }
+}
+or
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        for(char ch:s.toCharArray()){
+            if(ch>=65&&ch<=90){
+            ch=(char)(ch+32);
+            System.out.print(ch);
+        }
+        else if(ch>=97&&ch<=122){
+            ch=(char)(ch-32);
+            System.out.print(ch);
+        }
+        else
+        System.out.print(ch);
+        }
+    }
+}
+OR
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        for(char ch:s.toCharArray()){
+            if(ch>='A'&&ch<='Z'){
+            ch=(char)(ch+32);
+            System.out.print(ch);
+        }
+        else if(ch>='a'&&ch<='z'){
+            ch=(char)(ch-32);
+            System.out.print(ch);
+        }
+        else
+        System.out.print(ch);
+        }
+    }
+}

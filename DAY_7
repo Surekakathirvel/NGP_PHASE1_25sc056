@@ -215,3 +215,15 @@ class Main{
         System.out.print(obj);
     }
 }
+Q-12(Delete the particular character in the given string)
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s1 = sc.nextLine();
+        int n = sc.nextInt();
+        StringBuilder obj = new StringBuilder(s1);
+        obj.deleteCharAt(n);
+        System.out.print(obj);
+    }
+}

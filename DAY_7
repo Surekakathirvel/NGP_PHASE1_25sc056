@@ -135,3 +135,41 @@ class Main{
          System.out.print(rev);
     }
 }
+Q-7(TRAVERSE THE STRING USING ASCII VALUE)
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        int arr[]=new int[256];
+        for(char ch:s.toCharArray()){
+            arr[ch]++;
+         
+        }
+        for(int i=0;i<256;i++)
+        {
+            if(arr[i]==1)
+            System.out.print((char)(i));
+        }
+         
+    }
+}
+Q-8(Specific letter with frequceny)
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        int arr[]=new int[256];
+        for(char ch:s.toCharArray()){
+            arr[ch]++;
+         
+        }
+        for(int i=0;i<256;i++)
+        {
+            if(arr[i]>=1)
+            System.out.print((char)(i)+"="+arr[i]);
+        }
+         
+    }
+}

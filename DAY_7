@@ -19,3 +19,45 @@ class Main{
         System.out.print(c);
     }
 }
+Q-3(No.Of.Words in a given String)
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        int w=0;
+        for(char ch:s.toCharArray()){
+            if(ch==' ')
+            w++;
+        }
+        System.out.print("No.of words:"+(w+1));
+    }
+}
+OR
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine().trim();
+        int w=0;
+        for(char ch:s.toCharArray()){
+            if(ch==' ')
+            w++;
+        }
+        System.out.print("No.of words:"+(w+1));
+    }
+}
+Q-4(Count the no.of.vowels)
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        int w=0;
+        for(char ch:s.toCharArray()){
+            if(ch=='A'||ch=='E'||ch=='I'||ch=='O'||ch=='U'||ch=='a'||ch=='e'||ch=='i'||ch=='o'||ch=='u')
+            w++;
+        }
+        System.out.print("No.of.Vowels:"+w);
+    }
+}

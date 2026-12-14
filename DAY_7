@@ -173,3 +173,20 @@ class Main{
          
     }
 }
+Q-9(Palindrome )
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        String rev="";
+        for(char ch:s.toCharArray()){
+            rev=ch+rev;
+         
+        }
+        if(s.equals(rev))
+        System.out.print(rev+" is a Palindrome");
+        else
+        System.out.print(rev+" is not  a Palindrome");
+    }
+}

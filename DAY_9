@@ -1,1 +1,21 @@
-
+Q-1(Area using constructor)
+import java.util.*;
+class Main{
+    int len;
+    int bre;
+    Main(int l,int b){
+        this.len=l;
+        this.bre=b;
+    }
+    void area()
+    {
+        System.out.print("Area:"+(len*bre));
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int l =sc.nextInt();
+        int b = sc.nextInt();
+        Main sc1 = new Main(l,b);
+        sc1.area();
+    }
+}

@@ -132,7 +132,9 @@ public class Main
 	    Mother m=new Mother();
 	    m.gen32();
 	    m.gen2();
-	    
+        System.out.println("Grandfather properties :");
+	    Grandfather g=new Grandfather();
+	    g.gen1();  
 	}
 }
     

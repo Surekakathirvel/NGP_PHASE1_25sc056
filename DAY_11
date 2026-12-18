@@ -237,7 +237,7 @@ class Main{
 	   
 	}
 }
-Q-6
+Q-5
 A software development company is developing a Shape Area Calculation System for an educational application. The application should calculate the area of different geometric shapes, including Circle, Rectangle, and Triangle.
 
 To ensure code reusability and achieve runtime polymorphism, the company decides to implement the application using Java Object-Oriented Programming concepts.
@@ -319,4 +319,27 @@ class Main{
 	    t.calculatearea();
 	    
 	}
+}
+Q-6(ABSTRACT CLASS)
+import java.util.*;
+abstract class Vehicle{
+    abstract void start();
+}
+class Car extends Vehicle{
+    void start(){
+        System.out.println("Car starts by using the key.");
+    }
+}
+class Bike extends Vehicle{
+    void start(){
+        System.out.println("Bike starts by using self start.");
+    }
+}
+class Main{
+    public static void main(String[] args){
+        Car obj1 = new Car();
+        obj1.start();
+        Bike obj2 = new Bike();
+        obj2.start();
+    }
 }

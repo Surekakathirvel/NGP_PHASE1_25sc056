@@ -37,3 +37,22 @@ class Main{
 		obj.display(a,b,c,d);
 	}
 }
+Q-3(DIFFERENT ORDER OF PARAMETERS)
+import java.util.*;
+class Main{
+    void display(int a,char b){
+        System.out.println(a+" "+b);
+    }
+    void display(char b,int a){
+        System.out.println(b+" "+a);
+    }
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    int a=sc.nextInt();
+	    char b=sc.next().charAt(0);
+	    Main obj=new Main();
+		obj.display(a,b);
+		obj.display(b,a);
+	}
+}
+

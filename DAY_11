@@ -17,3 +17,23 @@ class Main{
 		obj.add(a,b,c);
 	}
 }
+Q-2(DIFFERENT TYPES OF PARAMETER)
+import java.util.*;
+class Main{
+    void display(int a,float b){
+        System.out.println(a+b);
+    }
+    void display(int a,float b,double c,String d){
+        System.out.println((a+b+c)+d);
+    }
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    int a=sc.nextInt();
+	    float b=sc.nextFloat();
+	    double c=sc.nextDouble();
+	    String d=sc.next();
+	    Main obj=new Main();
+		obj.display(a,b);
+		obj.display(a,b,c,d);
+	}
+}

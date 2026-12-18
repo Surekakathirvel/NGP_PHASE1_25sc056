@@ -343,3 +343,27 @@ class Main{
         obj2.start();
     }
 }
+Q-7(INTERFACE)
+import java.util.*;
+interface Camera{
+    void photo();
+}
+interface Music{
+    void playsongs();
+}
+class Vivo implements Camera,Music{
+    public void photo(){
+        System.out.println("Clarity is good");
+    }
+    public void playsongs(){
+        System.out.println("Sound is clear without noise");
+    }
+}
+
+class Main{
+    public static void main(String[] args){
+        Vivo obj = new Vivo();
+        obj.photo();
+        obj.playsongs();
+    }
+}

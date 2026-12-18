@@ -209,3 +209,37 @@ class Main
         System.out.println("Balance after withdraw "+obj.getBalance());
     }
 }
+Q-7(SUPER KEYWORD)
+class A{
+    int a=10;
+    A()
+    {
+        System.out.println("SUPER CLASS CONSTRUCTOR");
+    }
+    void display(){
+        System.out.println("super class");
+    }
+}
+class B extends A{
+    int a=15;
+    B(){
+        super();
+        System.out.println("SUB CLASS CONSTRUCTOR");
+    }
+    void display(){
+        super.display();
+        System.out.println("sub class display method");
+        System.out.print("superclass variable :"+super.a);
+    }
+}
+class Main{
+    public static void main(String[] args){
+        B b=new B();
+        b.display();
+    }
+}
+OUTPUT:SUPER CLASS CONSTRUCTOR
+  SUB CLASS CONSTRUCTOR
+  super class
+  sub class display method
+  superclass variable :10

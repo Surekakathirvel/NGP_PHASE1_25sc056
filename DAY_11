@@ -55,4 +55,81 @@ class Main{
 		obj.display(b,a);
 	}
 }
+You are asked to develop a Java application using the concept of Method Overloading.
+
+Create a class named Student with the following details:
+
+Student Information:
+- Student Name
+- Register Number
+- Subject Marks
+Requirements
+1. Create a class named Student.
+2. Declare the following instance variables:
+   - String studentName
+   - int registerNumber
+3. Create a constructor to initialize the student name and register number using user input.
+4. Create three overloaded methods with the same method name calculateTotal().
+Method	Description
+calculateTotal(int m1, int m2)	Calculate total of 2 subjects
+calculateTotal(int m1, int m2, int m3)	Calculate total of 3 subjects
+calculateTotal(int m1, int m2, int m3, int m4)	Calculate total of 4 subjects
+5. Get the number of subjects from the user.
+6. Based on the number of subjects, call the appropriate overloaded method.
+7. Display the student details and total marks.
+import java.util.*;
+class Student{
+    int reg;
+    String name;
+    Student(int reg,String name){
+        this.reg=reg;
+        this.name=name;
+    }
+    void display(int reg,String name){
+        System.out.println("Register Number: "+reg);
+        System.out.println("Name: "+name);
+    }
+    void total(int m1,int m2 ){
+        System.out.println("Mark 1 : "+m1);
+        System.out.println("Mark 2 : "+m2);
+        
+    }
+    void total(int m1,int m2,int m3){
+        System.out.println("Mark 1 "+m1);
+        System.out.println("Mark 2 : "+m2);
+        System.out.println("Mark 3 : "+m3);
+    }
+    void total(int m1,int m2,int m3,int m4){
+        System.out.println("Mark 1 "+m1);
+        System.out.println("Mark 2 : "+m2);
+        System.out.println("Mark 3 : "+m3);
+        System.out.println("Mark 4 : "+m4);
+        
+    }
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    System.out.println("Enter your Register number: ");
+	    int reg = sc.nextInt();
+	     System.out.println("Enter your Name: ");
+	    String name = sc.next();
+	    System.out.println("Enter your Mark1: ");
+	    int m1=sc.nextInt();
+	    System.out.println("Enter your Mark2: ");
+	    int m2=sc.nextInt();
+	    System.out.println("Enter your Mark3: ");
+	    int m3=sc.nextInt();
+	    System.out.println("Enter your Mark4: ");
+	    int m4=sc.nextInt();
+	    Student obj=new Student(reg,name);
+	    System.out.println("Enter your choice: ");
+	    int n=sc.nextInt();
+	    obj.display(reg,name);
+	    if(n==2)
+		obj.total(m1,m2);
+		else if(n==3)
+		obj.total(m1,m2,m3);
+		else
+		obj.total(m1,m2,m3,m4);
+	}
+}
 

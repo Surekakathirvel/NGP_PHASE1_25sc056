@@ -55,6 +55,7 @@ class Main{
 		obj.display(b,a);
 	}
 }
+Q-4
 You are asked to develop a Java application using the concept of Method Overloading.
 
 Create a class named Student with the following details:
@@ -209,4 +210,30 @@ switch(n)
 }
 s.display(total);
     }
+}
+q-5(METHOD OVERRIDING)
+import java.util.*;
+class Payment{
+   void pay(){
+       System.out.println("Payment should be processed by bank");
+   }
+}
+class gpay extends Payment{
+    void pay(){
+        System.out.println("Pin is requried");
+    }
+} 
+class creditcard extends Payment{
+    void pay(){
+        System.out.println("Number and Expiry data is Requried");
+    }
+}
+class Main{
+	public static void main(String[] args) {
+	    Payment g= new gpay();
+	    g.pay();
+	    Payment c=new creditcard();
+	    c.pay();
+	   
+	}
 }

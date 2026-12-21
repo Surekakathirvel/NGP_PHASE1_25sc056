@@ -188,6 +188,6 @@ public class Main
 	    System.out.println("Size of element: "+ obj.size());
 	    obj.clear();
 	    System.out.println(obj);
-	    obj.isEmpty();
+	    System.out.println(obj.isEmpty());
 	}
 }

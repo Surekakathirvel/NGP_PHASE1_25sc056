@@ -343,3 +343,36 @@ System.out.println("Final Bill Amount: Rs. "+fa);
 
     }
 }
+Q-12(STACK)
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        Stack <Integer> st = new Stack <Integer>();
+        st.push(10); 
+        st.push(20); 
+        st.push(30); 
+        System.out.println("Adding the data in Stack: "+st);
+        st.pop();
+        System.out.println("Remove the data in Stack: "+st);
+        st.peek(); 
+	    System.out.println("Return the Top element in Stack: "+st);
+	    System.out.println(st.empty()); 
+	    System.out.println(" element Present in Stack: "+st.search(10));
+	    st.add(40);
+	    System.out.println("Adding the data in Stack: "+st);
+	    System.out.println("Access the specific index: "+st.get(1)); 
+	    st.set(1, 100); 
+	    System.out.println("Replace element: "+st);
+	    System.out.println("contain element: "+st.contains(100)); 
+	    st.remove(1); 
+	    System.out.println("Remove the data in Stack: "+st);
+	    st.remove(Integer.valueOf(40)); 
+	    System.out.println("Remove the data in Stack: "+st);
+	    st.clear(); 
+	    System.out.println(st);
+	    System.out.println("Size of element: "+st.size()); 
+	    System.out.println(st.isEmpty()); 
+	}
+}

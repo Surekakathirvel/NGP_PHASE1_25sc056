@@ -235,3 +235,73 @@ public class Main
 	   
 	}
 }
+Q-11
+Scenario: Supermarket Billing System
+A supermarket wants to develop a Java application to calculate customers' shopping bills. The application should collect the prices of 5 products and calculate the total amount, discount and final bill.
+Problem Statement
+Create a Java program using a class called Shopping.
+6. Calculate the discount based on the following conditions:
+Total purchase amount	Discount
+Below ₹1,000	        No discount
+₹1,000 – ₹2,999	          10%
+₹3,000 – ₹4,999	          15%
+₹5,000 and above	  20%
+Sample Input
+Enter 5 product prices:
+
+500
+1200
+800
+1500
+1000
+
+
+Expected Output
+Product Prices:
+
+500
+1200
+800
+1500
+1000
+
+Total Amount: Rs. 5000
+
+Discount: 20%
+
+Discount Amount: Rs. 1000
+
+Final Bill Amount: Rs. 4000
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    ArrayList<Integer> m = new ArrayList<Integer>();
+	    int n = sc.nextInt();
+	    for(int i=0;i<n;i++)
+	    m.add(sc.nextInt());
+	    int total=0;
+	    for(int d:m)
+	        total=total+d;
+	    System.out.println("Total Mark: "+total);
+	    if(total<1000)
+	    System.out.println("No Discount");
+	    else if(total>=1000&&total<=2999){
+	        System.out.println("Discount:10%");
+	        System.out.println("Discount Amount: "+total*0.10);
+	        System.out.println("Final Bill Amount: "+(total-(total*0.10)));
+	    }
+	    else if(total>=3000&&total<=4999){
+	        System.out.println("Discount:15%");
+	        System.out.println("Discount Amount: "+total*0.15);
+	        System.out.println("Final Bill Amount: "+(total-(total*0.15)));
+	    }
+	    else{
+	        System.out.println("Discount:20%");
+	        System.out.println("Discount Amount: "+total*0.20);
+	        System.out.println("Final Bill Amount: "+(total-(total*0.20)));
+	    }
+	   
+	}
+}

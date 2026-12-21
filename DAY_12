@@ -191,3 +191,47 @@ public class Main
 	    System.out.println(obj.isEmpty());
 	}
 }
+Q-10
+A college wants to develop a simple Student Marks Management System using Java ArrayList.
+The application should collect marks from students and calculate their total and average marks.
+Problem Statement
+Create a Java program using a class called Student.
+Sample Input
+Enter 5 subject marks:
+
+80
+90
+75
+60
+85
+
+
+Expected Output
+Student Marks:
+
+80
+90
+75
+60
+85
+
+Total Marks: 390
+Average Marks: 78.0
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    ArrayList<Integer> m = new ArrayList<Integer>();
+	    int n = sc.nextInt();
+	    for(int i=0;i<n;i++)
+	    m.add(sc.nextInt());
+	    int total=0;
+	    for(int marks:m)
+	        total=total+marks;
+	    float avg = total/n;
+	    System.out.println("Total Mark: "+total);
+	    System.out.printf("Average:%.2f ",avg);
+	   
+	}
+}

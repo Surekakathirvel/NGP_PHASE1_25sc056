@@ -12,3 +12,92 @@ public class Main
 		System.out.println(obj);
 	}
 }
+Q-2(GET INPUT FROM USER)
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    ArrayList obj = new ArrayList();
+	    Scanner sc = new Scanner(System.in);
+	    int i,n;
+	    n=sc.nextInt();
+	    for(i=0;i<n;i++)
+	    obj.add(sc.nextInt());
+		System.out.println(obj);
+	}
+}
+Q-3
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    ArrayList<Integer> obj = new ArrayList<Integer>();
+	    obj.add(10);
+	    obj.add(20);
+	    obj.add(2.5); 			//ERROR IT USE FLOAT VALUE.
+		System.out.println(obj);
+	}
+}
+Q-4(Get the value)
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    ArrayList obj = new ArrayList();
+	    Scanner sc = new Scanner(System.in);
+	    int i,n;
+	    n=sc.nextInt();
+	    for(i=0;i<n;i++)
+	    obj.add(sc.nextInt());
+		System.out.println(obj);
+		obj.add(1,50);
+		System.out.println(obj);
+		System.out.println(obj.get(3));
+	}
+}
+Q-5(REPLACE THE DATA AND DELETE THE DATA)
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    ArrayList obj = new ArrayList();
+	    Scanner sc = new Scanner(System.in);
+	    int i,n;
+	    n=sc.nextInt();
+	    for(i=0;i<n;i++)
+	    obj.add(sc.nextInt());
+		System.out.println(obj);
+		obj.add(1,50);
+		System.out.println(obj);
+		System.out.println(obj.get(3));
+		obj.set(1,100);
+		System.out.println(obj);
+		obj.remove(5);
+		System.out.println(obj);
+	}
+}
+Q-6(REMOVE THE SPECIFIC VALUE AND PEINT THE SIZE OF LIST)
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    ArrayList obj = new ArrayList();
+	    Scanner sc = new Scanner(System.in);
+	    int i,n;
+	    n=sc.nextInt();
+	    for(i=0;i<n;i++)
+	    obj.add(sc.nextInt());
+		System.out.println(obj);
+		obj.add(1,50);
+		System.out.println(obj);
+		System.out.println(obj.get(3));
+		obj.set(1,100);
+		System.out.println(obj);
+		obj.remove(5);
+		System.out.println(obj);
+		obj.remove(Integer.valueOf(100));
+		System.out.println(obj);
+		System.out.println(obj.size());
+	    
+	}
+}

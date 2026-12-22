@@ -479,3 +479,21 @@ public class Main
 
 	}
 }
+Q-5(REMOVE DUPLICATE VALUE USING TREESET)
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc. nextInt();
+		int a[] = new int[n];
+		int i;
+		for(i=0;i<n;i++)
+		a[i]=sc.nextInt();
+		TreeSet<Integer> ts = new TreeSet<>();
+		for(i=0;i<n;i++)
+		ts.add(a[i]);
+		for(int num:ts)
+		System.out.print(num+" ");
+	}
+}

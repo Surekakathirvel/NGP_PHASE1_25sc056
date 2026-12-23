@@ -400,3 +400,45 @@ removeAllElements() - Removes all elements from the Vector.
 insertElementAt(element, index) - Inserts an element at the specified index.
 setSize(size) - Changes the number of elements in the Vector.
 toArray() - Converts the Vector into an array.
+
+import java.util.Arrays;
+import java.util.Vector;
+
+public class VectorMethodsDemo {
+    public static void main(String[] args) {
+        // Initialize a Vector of Strings
+        Vector<String> fruits = new Vector<>();
+        fruits.add("Apple");
+        fruits.add("Banana");
+        fruits.addElement("Mango");
+        fruits.add("Banana"); // Duplicate added to test index methods
+        System.out.println("Initial Vector: " + fruits);
+        fruits.add(1, "Orange");
+        fruits.insertElementAt("Grapes", 3);
+        System.out.println("After insertions: " + fruits);
+        System.out.println("Element at index 2 (get): " + fruits.get(2));
+        System.out.println("Element at index 3 (elementAt): " + fruits.elementAt(3));
+        System.out.println("First element: " + fruits.firstElement());
+        System.out.println("Last element: " + fruits.lastElement());
+        fruits.set(0, "Pineapple");
+        System.out.println("After replacing index 0: " + fruits);
+        System.out.println("Contains 'Mango'? " + fruits.contains("Mango"));
+        System.out.println("First index of 'Banana': " + fruits.indexOf("Banana"));
+        System.out.println("Last index of 'Banana': " + fruits.lastIndexOf("Banana"));
+        System.out.println("Current Size: " + fruits.size());
+        System.out.println("Current Capacity: " + fruits.capacity());
+        fruits.remove(2); // Removes element at index 2
+        fruits.remove("Grapes"); // Removes "Grapes"
+        fruits.removeElement("Banana"); // Removes first occurrence of "Banana"
+        System.out.println("After removals: " + fruits);
+        fruits.setSize(5); // Expands size to 5, padding extra slots with null
+        System.out.println("After setSize(5): " + fruits);
+        Object[] fruitArray = fruits.toArray();
+        System.out.println("Converted to Array: " + Arrays.toString(fruitArray));
+        fruits.clear();
+        System.out.println("After clear(), isEmpty(): " + fruits.isEmpty());
+        fruits.add("Kiwi");
+        fruits.removeAllElements();
+        System.out.println("After removeAllElements(), size: " + fruits.size());
+    }
+}

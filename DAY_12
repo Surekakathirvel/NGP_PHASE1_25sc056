@@ -376,3 +376,27 @@ public class Main
 	    System.out.println(st.isEmpty()); 
 	}
 }
+Vector 
+
+add(element)       - Adds an element to the Vector.
+add(index, element) - Adds an element at a specified index.
+get(index) - Returns the element at the specified index.
+set(index, element) - Replaces an element at the specified index.
+remove(index) - Removes the element at the specified index.
+remove(element) - Removes the specified element.
+size() - Returns the number of elements in the Vector.
+capacity() - Returns the current storage capacity of the Vector.
+contains(element) - Checks whether the element exists in the Vector.
+isEmpty() - Checks whether the Vector is empty.
+clear() - Removes all elements from the Vector.
+firstElement() - Returns the first element of the Vector.
+lastElement() - Returns the last element of the Vector.
+indexOf(element) - Returns the first occurrence index of an element.
+lastIndexOf(element) - Returns the last occurrence index of an element.
+elementAt(index) - Returns the element at the specified index.
+addElement(element) - Adds an element to the end of the Vector.
+removeElement(element)- Removes the first occurrence of the specified element.
+removeAllElements() - Removes all elements from the Vector.
+insertElementAt(element, index) - Inserts an element at the specified index.
+setSize(size) - Changes the number of elements in the Vector.
+toArray() - Converts the Vector into an array.

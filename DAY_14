@@ -78,4 +78,36 @@ public class Main
 		System.out.print(fib(i)+" ");
 	}
 }
- 
+Q-6(FACTORIAL)
+import java.util.*;
+public class Main
+{
+    static int fact(int n){
+        if(n==0||n==1)
+        return 1;
+        return n*fact(n-1);
+    }
+public static void main(String[] args) {
+   Scanner obj= new Scanner(System.in);
+   int n=obj.nextInt();
+int ans=fact(n);
+System.out.println("Factirial: "+ans);
+}
+}
+Q-7(PRODUCT OF EACH DIGITS)
+import java.util.*;
+public class Main
+{
+    static int pd(int n){
+        if(n==0)
+        return 1;
+        int res=pd(n/10);
+        return res*(n%10);//pd(n/10)*(n%10);
+    }
+public static void main(String[] args) {
+   Scanner obj= new Scanner(System.in);
+   int n=obj.nextInt();
+int ans=pd(n);
+System.out.println("Product of each digit:"+ans);
+}
+}

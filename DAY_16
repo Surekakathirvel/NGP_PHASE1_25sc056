@@ -256,3 +256,58 @@ Scanner obj=new Scanner(System.in);
    m.ceo();
 }
 }
+Q-6(SEARCHING THE GIVEN NUMBER)
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+    }
+}
+class Main
+{
+    Node head,tail;
+    void insert(int d){
+        Node n = new Node(d);
+        if(head==null){
+            head =n;
+            tail=n;
+        }
+        else{
+            tail.next=n;
+            tail=n;
+        }
+    }
+    void se(int s){
+        int min = Integer.MAX_VALUE;
+        if(head==null){
+            System.out.println("Linked list is empty");
+            return;
+        }
+        else{
+            tail=head;
+            while(tail!=null){
+                if(tail.data==s){
+                    System.out.print("Element is found");
+                    return;
+                }
+                tail=tail.next;
+            }
+           
+        System.out.print("Element is not found");
+        
+        }
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int d = sc.nextInt();
+        Main m = new Main();
+        while(d!=-1){
+            m.insert(d);
+            d=sc.nextInt();
+        }
+        m.se(10);
+    }
+}

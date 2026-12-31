@@ -32,6 +32,9 @@ class Queue{
             return;
         }
         System.out.println(front.data+" ");
+        front=front.next;
+        if(front==null)
+        rear=null;
     }
     void display(){
         if(front==null){
@@ -78,3 +81,4 @@ public class Main
 		}
 	}
 }
+
